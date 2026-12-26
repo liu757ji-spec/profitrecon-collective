@@ -1,0 +1,235 @@
+{
+  "no-memory": {
+    "summary": {
+      "runs": 9,
+      "mapping_inference_calls": 9,
+      "avg_retrieved_context_chars": 200,
+      "est_context_tokens_per_run": 50,
+      "stuffing_baseline_est_tokens_per_run": 1093,
+      "exceptions_flagged": 9,
+      "avg_elapsed_ms": 0.45,
+      "reconciliation_differences": [
+        "0.00",
+        "2.00"
+      ]
+    },
+    "runs": [
+      {
+        "platform": "etsy-export",
+        "run": 1,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 209,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 0.36
+      },
+      {
+        "platform": "etsy-export",
+        "run": 2,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 209,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 0.11
+      },
+      {
+        "platform": "etsy-export",
+        "run": 3,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 209,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 0.1
+      },
+      {
+        "platform": "shopify-export",
+        "run": 1,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 194,
+        "exceptions": 1,
+        "reconciliation_difference": "0.00",
+        "traces": 4,
+        "elapsed_ms": 0.08
+      },
+      {
+        "platform": "shopify-export",
+        "run": 2,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 194,
+        "exceptions": 1,
+        "reconciliation_difference": "0.00",
+        "traces": 4,
+        "elapsed_ms": 0.06
+      },
+      {
+        "platform": "shopify-export",
+        "run": 3,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 194,
+        "exceptions": 1,
+        "reconciliation_difference": "0.00",
+        "traces": 4,
+        "elapsed_ms": 0.07
+      },
+      {
+        "platform": "ebay-export",
+        "run": 1,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 197,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 3.13
+      },
+      {
+        "platform": "ebay-export",
+        "run": 2,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 197,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 0.08
+      },
+      {
+        "platform": "ebay-export",
+        "run": 3,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 197,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 0.06
+      }
+    ]
+  },
+  "shared": {
+    "summary": {
+      "runs": 9,
+      "mapping_inference_calls": 3,
+      "avg_retrieved_context_chars": 200,
+      "est_context_tokens_per_run": 50,
+      "stuffing_baseline_est_tokens_per_run": 1093,
+      "exceptions_flagged": 9,
+      "avg_elapsed_ms": 0.08,
+      "reconciliation_differences": [
+        "0.00",
+        "2.00"
+      ]
+    },
+    "runs": [
+      {
+        "platform": "etsy-export",
+        "run": 1,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 209,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 0.07
+      },
+      {
+        "platform": "etsy-export",
+        "run": 2,
+        "mapping_source": "shared memory mem-0002 (relevance 1.0)",
+        "inference_calls": 0,
+        "retrieved_context_chars": 209,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 8,
+        "elapsed_ms": 0.1
+      },
+      {
+        "platform": "etsy-export",
+        "run": 3,
+        "mapping_source": "shared memory mem-0002 (relevance 1.0)",
+        "inference_calls": 0,
+        "retrieved_context_chars": 209,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 12,
+        "elapsed_ms": 0.08
+      },
+      {
+        "platform": "shopify-export",
+        "run": 1,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 194,
+        "exceptions": 1,
+        "reconciliation_difference": "0.00",
+        "traces": 4,
+        "elapsed_ms": 0.07
+      },
+      {
+        "platform": "shopify-export",
+        "run": 2,
+        "mapping_source": "shared memory mem-0002 (relevance 1.0)",
+        "inference_calls": 0,
+        "retrieved_context_chars": 194,
+        "exceptions": 1,
+        "reconciliation_difference": "0.00",
+        "traces": 8,
+        "elapsed_ms": 0.06
+      },
+      {
+        "platform": "shopify-export",
+        "run": 3,
+        "mapping_source": "shared memory mem-0002 (relevance 1.0)",
+        "inference_calls": 0,
+        "retrieved_context_chars": 194,
+        "exceptions": 1,
+        "reconciliation_difference": "0.00",
+        "traces": 12,
+        "elapsed_ms": 0.06
+      },
+      {
+        "platform": "ebay-export",
+        "run": 1,
+        "mapping_source": "inferred",
+        "inference_calls": 1,
+        "retrieved_context_chars": 197,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 4,
+        "elapsed_ms": 0.07
+      },
+      {
+        "platform": "ebay-export",
+        "run": 2,
+        "mapping_source": "shared memory mem-0002 (relevance 1.0)",
+        "inference_calls": 0,
+        "retrieved_context_chars": 197,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 8,
+        "elapsed_ms": 0.06
+      },
+      {
+        "platform": "ebay-export",
+        "run": 3,
+        "mapping_source": "shared memory mem-0002 (relevance 1.0)",
+        "inference_calls": 0,
+        "retrieved_context_chars": 197,
+        "exceptions": 1,
+        "reconciliation_difference": "2.00",
+        "traces": 12,
+        "elapsed_ms": 0.13
+      }
+    ]
+  },
+  "fee_library_chars": 4371
+}

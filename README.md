@@ -26,15 +26,15 @@ wrong nobody can reconstruct why.
 
 ```mermaid
 flowchart LR
-    CSV[Messy export CSV] --> I[Ingest agent<br/>provenance + raw artifact]
-    I --> M[Map agent<br/>context_search first,<br/>infer only on a miss]
-    M --> R[Reconcile agent<br/>Decimal arithmetic,<br/>exception cases]
-    R --> E[Explain agent<br/>true profit + fee leaks,<br/>citing traces]
-    M -. promote verified mapping .-> D[(Meko datapack<br/>memory - knowledge -<br/>artifacts - traces)]
-    R -. exception case .-> D
-    D -. shared mapping, relevance 1.0 .-> M
-    I -. decision trace .-> D
-    E -. decision trace .-> D
+    CSV["Messy export CSV"] --> I["Ingest agent<br/>provenance + raw artifact"]
+    I --> M["Map agent<br/>context_search first<br/>infer only on a miss"]
+    M --> R["Reconcile agent<br/>Decimal arithmetic<br/>exception cases"]
+    R --> E["Explain agent<br/>true profit + fee leaks<br/>citing traces"]
+    M -. "promote verified mapping" .-> D[("Meko datapack<br/>memory - knowledge<br/>artifacts - traces")]
+    R -. "exception case" .-> D
+    D -. "shared mapping relevance 1.0" .-> M
+    I -. "decision trace" .-> D
+    E -. "decision trace" .-> D
 ```
 
 1. **Ingest** accepts order/settlement exports, records provenance, stores
